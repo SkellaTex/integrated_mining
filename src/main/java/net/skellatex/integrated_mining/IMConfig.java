@@ -14,6 +14,14 @@ public class IMConfig {
         public final BooleanValue silverEquipmentOreganized;
         @ConfigKey("silver_equipment_caverns_and_chasms")
         public final BooleanValue silverEquipmentCavernsAndChasms;
+        @ConfigKey("cc_copper_blocks")
+        public final BooleanValue CCCopperBlocks;
+        @ConfigKey("cc_copper_equipment")
+        public final BooleanValue CCCopperEquipment;
+        @ConfigKey("vb_copper_blocks")
+        public final BooleanValue VBCopperBlocks;
+        @ConfigKey("vb_copper_equipment")
+        public final BooleanValue VBCopperEquipment;
 
         @ConfigKey("more_silver")
         public final BooleanValue moreSilver;
@@ -48,9 +56,18 @@ public class IMConfig {
 
         public Common(ModConfigSpec.Builder builder) {
             builder.push("content_overlap");
+
+            builder.push("silver");
             this.defaultSilver = builder.comment("Determines the default silver (true for Caverns & Chasms, false for Oreganized)").define("Caverns & Chasms Silver", true);
             this.silverEquipmentOreganized = builder.comment("Disables Oreganized silver equipment if false").define("Oreganized Silver Equipment", true);
             this.silverEquipmentCavernsAndChasms = builder.comment("Disables Caverns & Chasms' silver equipment if false").define("Caverns & Chasms Silver Equipment", true);
+            builder.pop();
+            builder.push("copper");
+            this.CCCopperBlocks = builder.comment("Disables Caverns & Chasms copper chains, bars, lanterns and torches if false").define("C&C Copper Blocks", true);
+            this.CCCopperEquipment = builder.comment("Disables Caverns & Chasms copper armor and tools if false").define("C&C Copper Equipment", true);
+            this.VBCopperBlocks = builder.comment("Disables Vanilla Backport copper chains, bars, lanterns and torches if false").define("VB Copper Blocks", true);
+            this.VBCopperEquipment = builder.comment("Disables Vanilla Backport copper armor and tools if false").define("VB Copper Equipment", true);
+            builder.pop();
             builder.pop();
 
             builder.push("worldgen");

@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "integrated_mining:config",
+      "value": "cc_copper_block"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "c:rods/wooden"
+    },
+    "C": {
+      "tag": "caverns_and_chasms:cupric_fire_base_blocks"
+    },
+    "X": [
+      {
+        "item": "minecraft:coal"
+      },
+      {
+        "item": "minecraft:charcoal"
+      }
+    ]
+  },
+  "pattern": [
+    "X",
+    "#",
+    "C"
+  ],
+  "result": {
+    "count": 4,
+    "id": "caverns_and_chasms:cupric_torch"
+  }
+}

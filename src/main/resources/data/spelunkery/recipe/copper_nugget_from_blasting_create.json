@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "create",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "vanillabackport",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "cookingtime": 12,
+  "experience": 0.1,
+  "group": "copper_nugget",
+  "ingredient": {
+    "item": "spelunkery:raw_copper_nugget"
+  },
+  "result": {
+    "id": "create:copper_nugget"
+  },
+  "type": "minecraft:blasting"
+}

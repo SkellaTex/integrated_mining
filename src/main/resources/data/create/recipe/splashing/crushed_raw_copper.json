@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "modid": "vanillabackport",
+        "type": "neoforge:mod_loaded"
+      }
+    }
+  ],
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "create:crushed_raw_copper"
+    }
+  ],
+  "results": [
+    {
+      "count": 9,
+      "id": "create:copper_nugget"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:clay_ball"
+    }
+  ]
+}

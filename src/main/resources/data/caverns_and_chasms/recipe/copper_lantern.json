@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "integrated_mining:config",
+      "value": "cc_copper_blocks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:torch"
+    },
+    "X": {
+      "tag": "c:nuggets/copper"
+    }
+  },
+  "pattern": [
+    "XXX",
+    "X#X",
+    "XXX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "caverns_and_chasms:copper_lantern"
+  }
+}

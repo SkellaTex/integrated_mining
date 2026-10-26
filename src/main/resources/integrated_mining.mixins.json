@@ -3,7 +3,8 @@
   "package": "net.skellatex.integrated_mining.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "MobMixin"
+    "MobMixin",
+    "LootItemMixin"
   ],
   "injectors": {
     "defaultRequire": 1

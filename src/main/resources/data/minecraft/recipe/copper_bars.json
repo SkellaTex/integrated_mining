@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "integrated_mining:config",
+      "value": "vb_copper_blocks"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 16,
+    "id": "minecraft:copper_bars"
+  }
+}

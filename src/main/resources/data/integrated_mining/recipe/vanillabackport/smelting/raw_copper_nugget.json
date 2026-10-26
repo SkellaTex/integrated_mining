@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "vanillabackport",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "cookingtime": 23,
+  "experience": 0.1,
+  "group": "copper_nugget",
+  "ingredient": {
+    "item": "spelunkery:raw_copper_nugget"
+  },
+  "result": {
+    "id": "minecraft:copper_nugget"
+  },
+  "type": "minecraft:smelting"
+}

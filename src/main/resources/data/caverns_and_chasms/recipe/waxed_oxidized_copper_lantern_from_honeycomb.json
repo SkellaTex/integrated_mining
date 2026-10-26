@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "integrated_mining:config",
+      "value": "cc_copper_blocks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "waxed_oxidized_copper_lantern",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:oxidized_copper_lantern"
+    },
+    {
+      "tag": "c:wax"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "caverns_and_chasms:waxed_oxidized_copper_lantern"
+  }
+}

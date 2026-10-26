@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "integrated_mining:config",
+      "value": "cc_copper_blocks"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "waxed_weathered_copper_chain",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:weathered_copper_chain"
+    },
+    {
+      "tag": "c:wax"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "caverns_and_chasms:waxed_weathered_copper_chain"
+  }
+}

@@ -26,8 +26,8 @@
   "type": "neoforge:add_features",
   "biomes": "#minecraft:is_overworld",
   "features": [
-    "integrated_mining:more_silver_spelunkery",
-    "integrated_mining:more_silver_extra_spelunkery"
+    "integrated_mining:more_silver",
+    "integrated_mining:more_silver_extra"
   ],
   "step": "underground_ores"
 }
