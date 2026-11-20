@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "integrated_mining:silver_spear",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:necromium_spear",
+      "required": false
+    }
+  ]
+}

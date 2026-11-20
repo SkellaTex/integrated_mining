@@ -15,6 +15,10 @@
     {
       "type": "integrated_mining:config",
       "value": "raw_nuggets"
+    },
+    {
+      "type": "integrated_mining:config",
+      "value": "default_silver"
     }
   ],
   "type": "create:crushing",
@@ -27,7 +31,7 @@
   "results": [
     {
       "count": 18,
-      "id": "spelunkery:raw_silver_nugget"
+      "id": "integrated_mining:raw_silver_nugget"
     },
     {
       "chance": 0.75,

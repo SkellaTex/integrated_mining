@@ -16,6 +16,7 @@ public class IMItems {
     public static final DeferredItem<Item> ROUGH_SPINEL_SHARD = ITEMS.register("rough_spinel_shard", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> SPINEL_SHARD = ITEMS.register("spinel_shard", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> RAW_TIN_NUGGET = ITEMS.register("raw_tin_nugget", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> RAW_SILVER_NUGGET = ITEMS.register("raw_silver_nugget", () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> RAW_PALLADIUM_NUGGET = ITEMS.register("raw_palladium_nugget", () -> new Item(new Item.Properties()));
 
     // Create Compat

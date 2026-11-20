@@ -14,6 +14,12 @@
   "block.integrated_mining.tuff_tin_ore": "Tuff Tin Ore",
   "item.integrated_mining.raw_tin_nugget": "Raw Tin Nugget",
 
+  "block.integrated_mining.andesite_silver_ore": "Andesite Silver Ore",
+  "block.integrated_mining.diorite_silver_ore": "Diorite Silver Ore",
+  "block.integrated_mining.granite_silver_ore": "Granite Silver Ore",
+  "block.integrated_mining.tuff_silver_ore": "Tuff Silver Ore",
+  "item.integrated_mining.raw_silver_nugget": "Raw Silver Nugget",
+
   "block.integrated_mining.andesite_palladium_ore": "Andesite Palladium Ore",
   "block.integrated_mining.diorite_palladium_ore": "Diorite Palladium Ore",
   "block.integrated_mining.granite_palladium_ore": "Granite Palladium Ore",
@@ -31,5 +37,16 @@
   "item.integrated_mining.palladium_upgrade_smithing_template.description_2": "§7Applies to:",
   "item.integrated_mining.palladium_upgrade_smithing_template.description_3": " §9Leather Equipment",
   "item.integrated_mining.palladium_upgrade_smithing_template.description_4": "§7Ingredients:",
-  "item.integrated_mining.palladium_upgrade_smithing_template.description_5": " §9Palladium Ingot"
+  "item.integrated_mining.palladium_upgrade_smithing_template.description_5": " §9Palladium Ingot",
+
+  "item.integrated_mining.silver_spear": "Silver Spear",
+  "item.integrated_mining.necromium_spear": "Necromium Spear",
+  "item.integrated_mining.copper_spear": "Copper Spear",
+  "item.integrated_mining.exposed_copper_spear": "Exposed Copper Spear",
+  "item.integrated_mining.weathered_copper_spear": "Weathered Copper Spear",
+  "item.integrated_mining.oxidized_copper_spear": "Oxidized Copper Spear",
+  "item.integrated_mining.waxed_copper_spear": "Waxed Copper Spear",
+  "item.integrated_mining.waxed_exposed_copper_spear": "Waxed Exposed Copper Spear",
+  "item.integrated_mining.waxed_weathered_copper_spear": "Waxed Weathered Copper Spear",
+  "item.integrated_mining.waxed_oxidized_copper_spear": "Waxed Oxidized Copper Spear"
 }

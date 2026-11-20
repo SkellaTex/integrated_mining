@@ -6,7 +6,7 @@
     },
     {
       "type": "integrated_mining:config",
-      "value": "default_silver"
+      "value": "raw_nuggets"
     }
   ],
   "type": "minecraft:crafting_shapeless",
@@ -16,7 +16,7 @@
     }
   ],
   "result": {
-    "id": "spelunkery:raw_silver_nugget",
+    "id": "integrated_mining:raw_silver_nugget",
     "count": 9
   }
 }

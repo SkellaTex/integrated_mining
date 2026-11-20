@@ -1,0 +1,13 @@
+{
+  "values": {
+    "integrated_mining:copper_spear": {
+      "next_oxidation_stage": "integrated_mining:exposed_copper_spear"
+    },
+    "integrated_mining:exposed_copper_spear": {
+      "next_oxidation_stage": "integrated_mining:weathered_copper_spear"
+    },
+    "integrated_mining:weathered_copper_spear": {
+      "next_oxidation_stage": "integrated_mining:oxidized_copper_spear"
+    }
+  }
+}

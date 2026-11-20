@@ -1,0 +1,16 @@
+{
+  "values": {
+    "integrated_mining:copper_spear": {
+      "waxed": "caverns_and_chasms:waxed_copper_spear"
+    },
+    "integrated_mining:exposed_copper_spear": {
+      "waxed": "caverns_and_chasms:waxed_exposed_copper_spear"
+    },
+    "integrated_mining:weathered_copper_spear": {
+      "waxed": "caverns_and_chasms:waxed_weathered_copper_spear"
+    },
+    "integrated_mining:oxidized_copper_spear": {
+      "waxed": "caverns_and_chasms:waxed_oxidized_copper_spear"
+    }
+  }
+}

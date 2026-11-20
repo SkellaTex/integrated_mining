@@ -7,5 +7,6 @@ public class ModCompat {
     public static final String GALOSPHERE_ID = "galosphere";
     public static final String OREGANIZED_ID = "oreganized";
     public static final String SPELUNKERY_ID = "spelunkery";
+    public static final String VANILLA_BACKPORT_ID = "vanillabackport";
 
 }

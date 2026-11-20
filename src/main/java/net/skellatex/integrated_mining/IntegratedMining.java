@@ -9,6 +9,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
@@ -16,10 +17,10 @@ import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.AddPackFindersEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
-import net.skellatex.integrated_mining.registry.IMBlocks;
-import net.skellatex.integrated_mining.registry.IMConditionSerializers;
-import net.skellatex.integrated_mining.registry.IMItems;
-import net.skellatex.integrated_mining.registry.IMSoundTypes;
+import net.skellatex.integrated_mining.registry.*;
+
+import static net.skellatex.integrated_mining.compat.ModCompat.CAVERNS_AND_CHASMS_ID;
+import static net.skellatex.integrated_mining.compat.ModCompat.VANILLA_BACKPORT_ID;
 
 
 @Mod(IntegratedMining.MOD_ID)
@@ -35,6 +36,8 @@ public class IntegratedMining {
         IMConditionSerializers.CONDITION_SERIALIZERS.register(modEventBus);
 
         modContainer.registerConfig(ModConfig.Type.COMMON, IMConfig.COMMON_SPEC);
+
+        if (ModList.get().isLoaded(VANILLA_BACKPORT_ID) && (ModList.get().isLoaded(CAVERNS_AND_CHASMS_ID))) CCVBIntegration.register(modEventBus);
     }
 
     @SubscribeEvent

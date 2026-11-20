@@ -1,9 +1,9 @@
 {
   "replace": false,
   "values": [
-    "spelunkery:andesite_silver_ore",
-    "spelunkery:diorite_silver_ore",
-    "spelunkery:granite_silver_ore",
-    "spelunkery:tuff_silver_ore"
+    "integrated_mining:andesite_silver_ore",
+    "integrated_mining:diorite_silver_ore",
+    "integrated_mining:granite_silver_ore",
+    "integrated_mining:tuff_silver_ore"
   ]
 }

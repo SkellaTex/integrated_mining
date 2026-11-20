@@ -2,6 +2,7 @@ package net.skellatex.integrated_mining.registry;
 
 import java.util.function.Supplier;
 
+import com.blackgear.vanillabackport.common.registries.items.ModItems;
 import com.simibubi.create.AllCreativeModeTabs;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
@@ -37,23 +38,36 @@ public class IMTabs {
                     putBefore(event, Blocks.RAW_GOLD_BLOCK, IMBlocks.ROUGH_SPINEL_BLOCK);
                 }
                 if (IMConfig.COMMON.mores.get()) {
-                    putAfter(event, Blocks.DEEPSLATE_DIAMOND_ORE, IMBlocks.ANDESITE_SPINEL_ORE);
-                    putAfter(event, IMBlocks.ANDESITE_SPINEL_ORE.get(), IMBlocks.DIORITE_SPINEL_ORE);
-                    putAfter(event, IMBlocks.DIORITE_SPINEL_ORE.get(), IMBlocks.GRANITE_SPINEL_ORE);
-                    putAfter(event, IMBlocks.GRANITE_SPINEL_ORE.get(), IMBlocks.TUFF_SPINEL_ORE);
-                    putAfter(event, IMBlocks.TUFF_SPINEL_ORE.get(), IMBlocks.ANDESITE_TIN_ORE);
+                    putBefore(event, Blocks.GOLD_ORE, IMBlocks.ANDESITE_TIN_ORE);
                     putAfter(event, IMBlocks.ANDESITE_TIN_ORE.get(), IMBlocks.DIORITE_TIN_ORE);
                     putAfter(event, IMBlocks.DIORITE_TIN_ORE.get(), IMBlocks.GRANITE_TIN_ORE);
                     putAfter(event, IMBlocks.GRANITE_TIN_ORE.get(), IMBlocks.TUFF_TIN_ORE);
+                    if (IMConfig.COMMON.defaultSilver.get()) {
+                        putBefore(event, Blocks.REDSTONE_ORE, IMBlocks.ANDESITE_SILVER_ORE);
+                        putAfter(event, IMBlocks.ANDESITE_SILVER_ORE.get(), IMBlocks.DIORITE_SILVER_ORE);
+                        putAfter(event, IMBlocks.DIORITE_SILVER_ORE.get(), IMBlocks.GRANITE_SILVER_ORE);
+                        putAfter(event, IMBlocks.GRANITE_SILVER_ORE.get(), IMBlocks.TUFF_SILVER_ORE);
+                    }
+                    putBefore(event, Blocks.DIAMOND_ORE, IMBlocks.ANDESITE_SPINEL_ORE);
+                    putAfter(event, IMBlocks.ANDESITE_SPINEL_ORE.get(), IMBlocks.DIORITE_SPINEL_ORE);
+                    putAfter(event, IMBlocks.DIORITE_SPINEL_ORE.get(), IMBlocks.GRANITE_SPINEL_ORE);
+                    putAfter(event, IMBlocks.GRANITE_SPINEL_ORE.get(), IMBlocks.TUFF_SPINEL_ORE);
                 }
             }
             if (ModList.get().isLoaded(GALOSPHERE_ID) && ModList.get().isLoaded(SPELUNKERY_ID)) {
                 if (IMConfig.COMMON.mores.get()) {
-                    putAfter(event, Blocks.DEEPSLATE_DIAMOND_ORE, IMBlocks.ANDESITE_PALLADIUM_ORE);
+                    putBefore(event, Blocks.COPPER_ORE, IMBlocks.ANDESITE_PALLADIUM_ORE);
                     putAfter(event, IMBlocks.ANDESITE_PALLADIUM_ORE.get(), IMBlocks.DIORITE_PALLADIUM_ORE);
                     putAfter(event, IMBlocks.DIORITE_PALLADIUM_ORE.get(), IMBlocks.GRANITE_PALLADIUM_ORE);
                     putAfter(event, IMBlocks.GRANITE_PALLADIUM_ORE.get(), IMBlocks.TUFF_PALLADIUM_ORE);
                 }
+            }
+        }
+        if (tab == CreativeModeTabs.COMBAT) {
+            if (ModList.get().isLoaded(CAVERNS_AND_CHASMS_ID) && ModList.get().isLoaded(VANILLA_BACKPORT_ID)) {
+                putAfter(event, ModItems.STONE_SPEAR.get(), CCVBIntegration.COPPER_SPEAR);
+                putAfter(event, ModItems.GOLDEN_SPEAR.get(), CCVBIntegration.SILVER_SPEAR);
+                putAfter(event, ModItems.NETHERITE_SPEAR.get(), CCVBIntegration.NECROMIUM_SPEAR);
             }
         }
 
@@ -66,6 +80,9 @@ public class IMTabs {
                 }
                 if (IMConfig.COMMON.rawNuggets.get()) {
                     putBefore(event, Items.COAL, IMItems.RAW_TIN_NUGGET);
+                    if (IMConfig.COMMON.defaultSilver.get()) {
+                        putAfter(event, IMItems.RAW_TIN_NUGGET, IMItems.RAW_SILVER_NUGGET);
+                    }
                 }
             }
             if (ModList.get().isLoaded(GALOSPHERE_ID) && ModList.get().isLoaded(SPELUNKERY_ID)) {

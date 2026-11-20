@@ -13,7 +13,7 @@
   "experience": 0.1,
   "group": "silver_nugget",
   "ingredient": {
-    "item": "spelunkery:raw_silver_nugget"
+    "item": "integrated_mining:raw_silver_nugget"
   },
   "result": {
     "id": "caverns_and_chasms:silver_nugget"

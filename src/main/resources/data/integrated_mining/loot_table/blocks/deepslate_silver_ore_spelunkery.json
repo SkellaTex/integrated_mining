@@ -45,7 +45,7 @@
             },
             {
               "type": "minecraft:item",
-              "name": "spelunkery:raw_silver_nugget",
+              "name": "integrated_mining:raw_silver_nugget",
               "functions": [
                 {
                   "function": "minecraft:set_count",

@@ -43,6 +43,15 @@ public class IMBlocks {
     public static final Supplier<Block> TUFF_TIN_ORE = registerBlock("tuff_tin_ore",
             () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundTypes.TIN_ORE_SOUNDS)));
 
+    public static final Supplier<Block> ANDESITE_SILVER_ORE = registerBlock("andesite_silver_ore",
+            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+    public static final Supplier<Block> DIORITE_SILVER_ORE = registerBlock("diorite_silver_ore",
+            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+    public static final Supplier<Block> GRANITE_SILVER_ORE = registerBlock("granite_silver_ore",
+            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
+    public static final Supplier<Block> TUFF_SILVER_ORE = registerBlock("tuff_silver_ore",
+            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(SoundType.TUFF)));
+
     // Spelunkery - Galosphere compat
     public static final Supplier<Block> ANDESITE_PALLADIUM_ORE = registerBlock("andesite_palladium_ore",
             () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));

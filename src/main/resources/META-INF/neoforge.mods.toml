@@ -7,7 +7,7 @@ logoBlur=false
 [[mods]]
 modId="integrated_mining"
 displayName="Integrated Mining"
-version="1.2.0"
+version="1.2.1"
 authors="SkellaTex"
 description='''
 Compatibility patch for several mining-related mods.

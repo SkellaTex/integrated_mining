@@ -6,22 +6,23 @@
     },
     {
       "type": "integrated_mining:config",
-      "value": "default_silver"
+      "value": "raw_nuggets"
     }
   ],
   "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "###",
-    "###",
-    "###"
-  ],
   "key": {
-    "#": {
-      "item": "spelunkery:raw_silver_nugget"
+    "E": {
+      "item": "integrated_mining:raw_silver_nugget"
     }
   },
+  "pattern": [
+    "EEE",
+    "EEE",
+    "EEE"
+  ],
   "result": {
     "id": "caverns_and_chasms:raw_silver",
     "count": 1
-  }
+  },
+  "show_notification": true
 }

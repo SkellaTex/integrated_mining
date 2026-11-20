@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "vanillabackport",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "modid": "caverns_and_chasms",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "integrated_mining:config",
+      "value": "cc_copper_equipment"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "I": {
+      "item": "minecraft:waxed_oxidized_copper"
+    },
+    "N": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "  I",
+    " N ",
+    "N  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "integrated_mining:waxed_oxidized_copper_spear"
+  }
+}

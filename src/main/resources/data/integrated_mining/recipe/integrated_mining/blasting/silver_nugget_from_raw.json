@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "modid": "caverns_and_chasms",
+      "type": "neoforge:mod_loaded"
+    },
+    {
+      "type": "integrated_mining:config",
+      "value": "raw_nuggets"
+    }
+  ],
+  "type": "minecraft:blasting",
+  "cookingtime": 12,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "integrated_mining:raw_silver_nugget"
+  },
+  "result": {
+    "count": 1,
+    "id": "caverns_and_chasms:silver_nugget"
+  }
+}
