@@ -2,7 +2,6 @@ package net.skellatex.integrated_mining.registry;
 
 import java.util.function.Supplier;
 
-import com.blackgear.vanillabackport.common.registries.items.ModItems;
 import com.simibubi.create.AllCreativeModeTabs;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
@@ -65,9 +64,9 @@ public class IMTabs {
         }
         if (tab == CreativeModeTabs.COMBAT) {
             if (ModList.get().isLoaded(CAVERNS_AND_CHASMS_ID) && ModList.get().isLoaded(VANILLA_BACKPORT_ID)) {
-                putAfter(event, ModItems.STONE_SPEAR.get(), CCVBIntegration.COPPER_SPEAR);
-                putAfter(event, ModItems.GOLDEN_SPEAR.get(), CCVBIntegration.SILVER_SPEAR);
-                putAfter(event, ModItems.NETHERITE_SPEAR.get(), CCVBIntegration.NECROMIUM_SPEAR);
+                putBefore(event, Items.WOODEN_AXE, CCVBIntegration.COPPER_SPEAR);
+                putAfter(event, CCVBIntegration.COPPER_SPEAR.get(), CCVBIntegration.SILVER_SPEAR);
+                putAfter(event, CCVBIntegration.SILVER_SPEAR.get(), CCVBIntegration.NECROMIUM_SPEAR);
             }
         }
 
