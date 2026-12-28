@@ -1,0 +1,60 @@
+{
+  "values": [
+    {
+      "id": "integrated_mining:blemished_silver_block",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:tarnished_silver_block",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:blemished_silver_bars",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:tarnished_silver_bars",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:blemished_silver_bricks",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:tarnished_silver_bricks",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:blemished_silver_brick_slab",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:tarnished_silver_brick_slab",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:blemished_silver_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:tarnished_silver_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:blemished_silver_brick_wall",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:tarnished_silver_brick_wall",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:blemished_chiseled_silver_bricks",
+      "required": false
+    },
+    {
+      "id": "integrated_mining:tarnished_chiseled_silver_bricks",
+      "required": false
+    }
+  ]
+}

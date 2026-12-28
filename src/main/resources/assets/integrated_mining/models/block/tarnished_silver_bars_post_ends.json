@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/iron_bars_post_ends",
+  "textures": {
+    "edge": "integrated_mining:block/tarnished_silver_bars_edge",
+    "particle": "integrated_mining:block/tarnished_silver_bars"
+  }
+}

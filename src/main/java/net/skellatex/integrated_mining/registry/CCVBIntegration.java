@@ -1,5 +1,6 @@
 package net.skellatex.integrated_mining.registry;
 
+import com.blackgear.vanillabackport.common.level.items.NautilusArmorItem;
 import com.blackgear.vanillabackport.common.level.items.spear.SpearItem;
 import com.teamabnormals.caverns_and_chasms.core.other.CCTiers;
 import net.minecraft.world.item.Item;
@@ -9,6 +10,8 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.skellatex.integrated_mining.IntegratedMining;
 import net.skellatex.integrated_mining.content.item.WeatheringSpearItem;
+
+import java.util.function.Supplier;
 
 public class CCVBIntegration {
 
@@ -40,7 +43,7 @@ public class CCVBIntegration {
                     5.1F,
                     10.0F,
                     4.6F,
-                    new Item.Properties()));
+                    new Item.Properties().fireResistant()));
 
     public static final DeferredItem<Item> COPPER_SPEAR = ITEMS.register("copper_spear",
             properties -> new WeatheringSpearItem(
@@ -157,6 +160,9 @@ public class CCVBIntegration {
                     12.5F,
                     4.6F,
                     new Item.Properties()));
+
+    public static final Supplier<Item> SILVER_NAUTILUS_ARMOR = ITEMS.register("silver_nautilus_armor",
+            properties -> new NautilusArmorItem(CCTiers.CCArmorMaterials.SILVER, new Item.Properties().stacksTo(1)));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

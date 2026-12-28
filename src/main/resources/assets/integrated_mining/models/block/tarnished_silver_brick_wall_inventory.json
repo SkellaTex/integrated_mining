@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "integrated_mining:block/tarnished_silver_bricks"
+  }
+}

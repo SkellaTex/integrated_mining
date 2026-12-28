@@ -1,0 +1,10 @@
+{
+  "values": {
+    "integrated_mining:blemished_silver_ingot": {
+      "placed_item": "integrated_mining:blemished_silver_ingot_placed"
+    },
+    "integrated_mining:tarnished_silver_ingot": {
+      "placed_item": "integrated_mining:tarnished_silver_ingot_placed"
+    }
+  }
+}

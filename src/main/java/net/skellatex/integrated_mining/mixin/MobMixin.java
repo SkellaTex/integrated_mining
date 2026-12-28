@@ -46,7 +46,7 @@ public abstract class MobMixin {
     )
     private void stripSilverArmor(RandomSource random, DifficultyInstance difficulty, CallbackInfo ci) {
         Mob self = (Mob) (Object) this;
-        if (ModList.get().isLoaded(CAVERNS_AND_CHASMS_ID) && !IMConfig.COMMON.silverEquipmentCavernsAndChasms.get()) {
+        if (ModList.get().isLoaded(CAVERNS_AND_CHASMS_ID) && !IMConfig.COMMON.CCSilverEquipment.get()) {
             for (EquipmentSlot slot : EquipmentSlot.values()) {
                 if (slot.isArmor()) {
                     ItemStack stack = self.getItemBySlot(slot);

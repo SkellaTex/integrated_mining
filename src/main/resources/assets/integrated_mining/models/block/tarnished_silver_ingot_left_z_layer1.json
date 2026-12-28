@@ -1,0 +1,6 @@
+{
+  "parent": "caverns_and_chasms:block/template_ingot_left_z_layer1",
+  "textures": {
+    "ingot": "integrated_mining:block/tarnished_silver_ingot"
+  }
+}

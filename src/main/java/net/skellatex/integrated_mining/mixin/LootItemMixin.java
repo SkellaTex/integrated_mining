@@ -27,23 +27,33 @@ public class LootItemMixin {
     @Shadow @Final
     private Holder<Item> item;
 
-    private static final Set<String> CC_COPPER_HORSE_ARMOR = Set.of(
+    private static final Set<String> CC_COPPER_EQUIPMENT = Set.of(
             "caverns_and_chasms:copper_horse_armor"
     );
 
-    private static final Set<String> VB_COPPER_HORSE_ARMOR = Set.of(
-            "minecraft:copper_horse_armor"
+    private static final Set<String> VB_COPPER_EQUIPMENT = Set.of(
+            "minecraft:copper_horse_armor",
+            "minecraft:copper_sword",
+            "minecraft:copper_axe",
+            "minecraft:copper_pickaxe",
+            "minecraft:copper_shovel",
+            "minecraft:copper_hoe",
+            "minecraft:copper_spear",
+            "minecraft:copper_helmet",
+            "minecraft:copper_chestplate",
+            "minecraft:copper_leggings",
+            "minecraft:copper_boots"
     );
 
     @Inject(method = "createItemStack", at = @At("HEAD"), cancellable = true)
     private void skipBlockedItem(Consumer<ItemStack> consumer, LootContext context, CallbackInfo ci) {
         if (ModList.get().isLoaded(CAVERNS_AND_CHASMS_ID) && !IMConfig.COMMON.CCCopperEquipment.get()) {
-            if (CC_COPPER_HORSE_ARMOR.contains(this.item.value().builtInRegistryHolder().getRegisteredName())) {
+            if (CC_COPPER_EQUIPMENT.contains(this.item.value().builtInRegistryHolder().getRegisteredName())) {
                 ci.cancel();
             }
         }
         if (ModList.get().isLoaded("vanillabackport") && !IMConfig.COMMON.VBCopperEquipment.get()) {
-            if (VB_COPPER_HORSE_ARMOR.contains(this.item.value().builtInRegistryHolder().getRegisteredName())) {
+            if (VB_COPPER_EQUIPMENT.contains(this.item.value().builtInRegistryHolder().getRegisteredName())) {
                 ci.cancel();
             }
         }

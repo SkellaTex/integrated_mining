@@ -11,9 +11,9 @@ public class IMConfig {
         @ConfigKey("default_silver")
         public final BooleanValue defaultSilver;
         @ConfigKey("silver_equipment_oreganized")
-        public final BooleanValue silverEquipmentOreganized;
+        public final BooleanValue OSilverEquipment;
         @ConfigKey("silver_equipment_caverns_and_chasms")
-        public final BooleanValue silverEquipmentCavernsAndChasms;
+        public final BooleanValue CCSilverEquipment;
         @ConfigKey("cc_copper_blocks")
         public final BooleanValue CCCopperBlocks;
         @ConfigKey("cc_copper_equipment")
@@ -38,8 +38,6 @@ public class IMConfig {
         public final BooleanValue cheaperLeadBolts;
         @ConfigKey("old_rope_ladder")
         public final BooleanValue oldRopeLadder;
-        @ConfigKey("silver_tarnishing_recipes")
-        public final BooleanValue silverTarnishingRecipes;
         @ConfigKey("silver_untarnishing_recipes")
         public final BooleanValue silverUntarnishingRecipes;
 
@@ -54,13 +52,16 @@ public class IMConfig {
         @ConfigKey("mores")
         public final BooleanValue mores;
 
+        @ConfigKey("remove_disabled_content_from_tabs")
+        public final BooleanValue removeDisabledContentFromTabs;
+
         public Common(ModConfigSpec.Builder builder) {
             builder.push("content_overlap");
 
             builder.push("silver");
             this.defaultSilver = builder.comment("Determines the default silver (true for Caverns & Chasms, false for Oreganized)").define("Caverns & Chasms Silver", true);
-            this.silverEquipmentOreganized = builder.comment("Disables Oreganized silver equipment if false").define("Oreganized Silver Equipment", true);
-            this.silverEquipmentCavernsAndChasms = builder.comment("Disables Caverns & Chasms' silver equipment if false").define("Caverns & Chasms Silver Equipment", true);
+            this.OSilverEquipment = builder.comment("Disables Oreganized silver equipment if false").define("Oreganized Silver Equipment", true);
+            this.CCSilverEquipment = builder.comment("Disables Caverns & Chasms' silver equipment if false").define("Caverns & Chasms Silver Equipment", true);
             builder.pop();
             builder.push("copper");
             this.CCCopperBlocks = builder.comment("Disables Caverns & Chasms copper chains, bars, lanterns and torches if false").define("C&C Copper Blocks", true);
@@ -82,7 +83,6 @@ public class IMConfig {
             this.cheaperLeadBolts = builder.comment("If Lead Bolts from Oreganized should cost less to craft").define("Cheaper Lead Bolts", true);
             this.oldRopeLadder = builder.comment("If Rope Ladders from Spelunkery should use the old recipe").define("Old Rope Ladder Recipe", false);
             this.silverEquipmentCrafting = builder.comment("Adds recipes for Oreganized silver equipment if enabled").define("Silver Equipment Crafing", false);
-            this.silverTarnishingRecipes = builder.comment("Enables Create bulk haunting recipes for tarnishing Oreganized silver blocks").define("Silver Tarnishing Recipes", true);
             this.silverUntarnishingRecipes = builder.comment("Enables Create sandpaper polishing recipes for untarnishing Oreganized silver blocks").define("Silver Untarnishing Recipes", true);
             builder.pop();
 
@@ -91,6 +91,10 @@ public class IMConfig {
             this.roughGems = builder.comment("Whether this mod's Rough Gems should be enabled if Spelunkery is loaded").define("Rough Gems", true);
             this.mores = builder.comment("Whether this mod's ore variants should be enabled if Spelunkery is loaded").define("Ore Variants", true);
             this.oldSterling = builder.comment("Brings back Galosphere's Palladium Smithing Template and old recipes for Sterling armor if enabled").define("Old Sterling Crafing", false);
+            builder.pop();
+
+            builder.push("experimental");
+            this.removeDisabledContentFromTabs = builder.comment("Whether to remove disabled blocks & items from creative tabs (may be unstable)").define("Remove Creative Tab Content", false);
             builder.pop();
         }
     }

@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "caverns_and_chasms"
+    },
+    {
+      "type": "integrated_mining:config",
+      "value": "silver_equipment_caverns_and_chasms"
+    },
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "integrated_mining:config",
+        "value": "silver_equipment_oreganized"
+      }
+    }
+  ],
+  "type": "oreganized:replace_item",
+  "conditions": [
+    {
+      "chance": 0.035714287,
+      "condition": "minecraft:random_chance"
+    },
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "integrated_mining:gameplay/antiques_polishing"
+    }
+  ],
+  "item": {
+    "count": 1,
+    "id": "caverns_and_chasms:silver_helmet"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "values": [
+    {
+      "id": "caverns_and_chasms:silver_block",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_brick_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:silver_brick_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_silver_bricks",
+      "required": false
+    }
+  ]
+}

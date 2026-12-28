@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "integrated_mining:blemished_silver_bricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "integrated_mining:blemished_silver_brick_wall"
+  }
+}

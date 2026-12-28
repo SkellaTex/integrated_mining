@@ -1,0 +1,7 @@
+{
+  "parent": "caverns_and_chasms:block/template_copper_chain",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "all": "integrated_mining:block/tarnished_silver_chain"
+  }
+}

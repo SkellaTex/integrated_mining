@@ -121,17 +121,20 @@ configurations {
 }
 
 dependencies {
-    implementation "curse.maven:blueprint-382216:8397829"
+    implementation "curse.maven:blueprint-382216:10326879"
     implementation "curse.maven:jei-238222:7391682"
     implementation "curse.maven:galosphere-631098:7382684"
-    implementation "curse.maven:oreganized-769203:9595241"
-    implementation "curse.maven:caverns-and-chasms-438005:8155745"
+    implementation "curse.maven:oreganized-769203:10254311"
+    implementation "curse.maven:caverns-and-chasms-438005:10478466"
     implementation "curse.maven:create-328085:7963363"
     implementation "curse.maven:selene-499980:8510630"
     implementation "maven.modrinth:krskFMfA:A9ac6DN7"
     implementation "curse.maven:advanced-xray-256256:5432850"
     implementation "curse.maven:vanillabackport-417430:9318571"
     implementation "curse.maven:platform-997634:9318519"
+    implementation "curse.maven:jade-324717:8591319"
+    implementation "maven.modrinth:YvQaVVe4:CS3hcszQ"
+    implementation "maven.modrinth:NWxwBn6i:eq7z4Uuy"
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"

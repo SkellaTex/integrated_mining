@@ -35,13 +35,13 @@ public class IMBlocks {
             () -> new DropExperienceBlock(UniformInt.of(2, 5), Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(SoundType.TUFF)));
 
     public static final Supplier<Block> ANDESITE_TIN_ORE = registerBlock("andesite_tin_ore",
-            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundTypes.TIN_ORE_SOUNDS)));
+            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundEvents.TIN_ORE_SOUNDS)));
     public static final Supplier<Block> DIORITE_TIN_ORE = registerBlock("diorite_tin_ore",
-            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundTypes.TIN_ORE_SOUNDS)));
+            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundEvents.TIN_ORE_SOUNDS)));
     public static final Supplier<Block> GRANITE_TIN_ORE = registerBlock("granite_tin_ore",
-            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundTypes.TIN_ORE_SOUNDS)));
+            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundEvents.TIN_ORE_SOUNDS)));
     public static final Supplier<Block> TUFF_TIN_ORE = registerBlock("tuff_tin_ore",
-            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundTypes.TIN_ORE_SOUNDS)));
+            () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops().sound(IMSoundEvents.TIN_ORE_SOUNDS)));
 
     public static final Supplier<Block> ANDESITE_SILVER_ORE = registerBlock("andesite_silver_ore",
             () -> new Block(Block.Properties.ofFullCopy(Blocks.IRON_ORE).requiresCorrectToolForDrops()));
@@ -64,7 +64,7 @@ public class IMBlocks {
 
     // Galosphere - Caverns & Chasms compat
     public static final Supplier<Block> CUPRIC_LIGHT_STAND = registerBlock("cupric_light_stand",
-            () -> new IMLightStandBlock(Block.Properties.of().mapColor(MapColor.COLOR_CYAN).requiresCorrectToolForDrops().sound(IMSoundTypes.PALLADIUM_SOUNDS).strength(3.0F, 6.0F).lightLevel((state) -> (Boolean)state.getValue(BlockStateProperties.LIT) && state.getValue(IMLightStandBlock.HALF) == DoubleBlockHalf.UPPER ? 10 : 0).pushReaction(PushReaction.DESTROY).noOcclusion()));
+            () -> new IMLightStandBlock(Block.Properties.of().mapColor(MapColor.COLOR_CYAN).requiresCorrectToolForDrops().sound(IMSoundEvents.PALLADIUM_SOUNDS).strength(3.0F, 6.0F).lightLevel((state) -> (Boolean)state.getValue(BlockStateProperties.LIT) && state.getValue(IMLightStandBlock.HALF) == DoubleBlockHalf.UPPER ? 10 : 0).pushReaction(PushReaction.DESTROY).noOcclusion()));
     public static final Supplier<Block> CUPRIC_CHANDELIER = registerBlock("cupric_chandelier",
             () -> new IMChandelierBlock(Block.Properties.of().noCollission().requiresCorrectToolForDrops().strength(3.5F).sound(SoundType.LANTERN).lightLevel((state) -> 9).noOcclusion()));
 

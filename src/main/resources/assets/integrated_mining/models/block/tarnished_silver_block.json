@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "integrated_mining:block/tarnished_silver_block"
+  }
+}

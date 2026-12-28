@@ -18,6 +18,26 @@
     "integrated_mining:granite_palladium_ore",
     "integrated_mining:tuff_palladium_ore",
     "integrated_mining:cupric_chandelier",
-    "integrated_mining:cupric_light_stand"
+    "integrated_mining:cupric_light_stand",
+    "integrated_mining:blemished_silver_ingot_placed",
+    "integrated_mining:tarnished_silver_ingot_placed",
+    "integrated_mining:blemished_silver_block",
+    "integrated_mining:tarnished_silver_block",
+    "integrated_mining:blemished_silver_bars",
+    "integrated_mining:tarnished_silver_bars",
+    "integrated_mining:blemished_silver_chain",
+    "integrated_mining:tarnished_silver_chain",
+    "integrated_mining:blemished_silver_bricks",
+    "integrated_mining:tarnished_silver_bricks",
+    "integrated_mining:blemished_silver_brick_stairs",
+    "integrated_mining:tarnished_silver_brick_stairs",
+    "integrated_mining:blemished_silver_brick_slab",
+    "integrated_mining:tarnished_silver_brick_slab",
+    "integrated_mining:blemished_silver_brick_wall",
+    "integrated_mining:tarnished_silver_brick_wall",
+    "integrated_mining:blemished_chiseled_silver_bricks",
+    "integrated_mining:tarnished_chiseled_silver_bricks",
+    "integrated_mining:blemished_medium_weighted_pressure_plate",
+    "integrated_mining:tarnished_medium_weighted_pressure_plate"
   ]
 }

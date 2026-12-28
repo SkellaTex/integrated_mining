@@ -3,6 +3,10 @@
     "integrated_mining:andesite_silver_ore",
     "integrated_mining:diorite_silver_ore",
     "integrated_mining:granite_silver_ore",
-    "integrated_mining:tuff_silver_ore"
+    "integrated_mining:tuff_silver_ore",
+    "integrated_mining:blemished_silver_ingot_placed",
+    "integrated_mining:tarnished_silver_ingot_placed",
+    "integrated_mining:blemished_silver_block",
+    "integrated_mining:tarnished_silver_block"
   ]
 }

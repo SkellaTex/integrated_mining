@@ -1,0 +1,64 @@
+{
+  "values": {
+    "caverns_and_chasms:silver_ingot": {
+      "next_stage": "integrated_mining:blemished_silver_ingot_placed"
+    },
+    "integrated_mining:blemished_silver_ingot_placed": {
+      "next_stage": "integrated_mining:tarnished_silver_ingot_placed"
+    },
+    "caverns_and_chasms:silver_block": {
+      "next_stage": "integrated_mining:blemished_silver_block"
+    },
+    "integrated_mining:blemished_silver_block": {
+      "next_stage": "integrated_mining:tarnished_silver_block"
+    },
+    "caverns_and_chasms:silver_bars": {
+      "next_stage": "integrated_mining:blemished_silver_bars"
+    },
+    "integrated_mining:blemished_silver_bars": {
+      "next_stage": "integrated_mining:tarnished_silver_bars"
+    },
+    "caverns_and_chasms:medium_weighted_pressure_plate": {
+      "next_stage": "integrated_mining:blemished_medium_weighted_pressure_plate"
+    },
+    "integrated_mining:blemished_medium_weighted_pressure_plate": {
+      "next_stage": "integrated_mining:tarnished_medium_weighted_pressure_plate"
+    },
+    "caverns_and_chasms:silver_chain": {
+      "next_stage": "integrated_mining:blemished_silver_chain"
+    },
+    "integrated_mining:blemished_silver_chain": {
+      "next_stage": "integrated_mining:tarnished_silver_chain"
+    },
+    "caverns_and_chasms:silver_bricks": {
+      "next_stage": "integrated_mining:blemished_silver_bricks"
+    },
+    "integrated_mining:blemished_silver_bricks": {
+      "next_stage": "integrated_mining:tarnished_silver_bricks"
+    },
+    "caverns_and_chasms:silver_brick_stairs": {
+      "next_stage": "integrated_mining:blemished_silver_brick_stairs"
+    },
+    "integrated_mining:blemished_silver_brick_stairs": {
+      "next_stage": "integrated_mining:tarnished_silver_brick_stairs"
+    },
+    "caverns_and_chasms:silver_brick_slab": {
+      "next_stage": "integrated_mining:blemished_silver_brick_slab"
+    },
+    "integrated_mining:blemished_silver_brick_slab": {
+      "next_stage": "integrated_mining:tarnished_silver_brick_slab"
+    },
+    "caverns_and_chasms:silver_brick_wall": {
+      "next_stage": "integrated_mining:blemished_silver_brick_wall"
+    },
+    "integrated_mining:blemished_silver_brick_wall": {
+      "next_stage": "integrated_mining:tarnished_silver_brick_wall"
+    },
+    "caverns_and_chasms:chiseled_silver_bricks": {
+      "next_stage": "integrated_mining:blemished_chiseled_silver_bricks"
+    },
+    "integrated_mining:blemished_chiseled_silver_bricks": {
+      "next_stage": "integrated_mining:tarnished_chiseled_silver_bricks"
+    }
+  }
+}

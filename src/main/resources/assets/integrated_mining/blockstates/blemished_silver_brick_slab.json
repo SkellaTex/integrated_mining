@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "integrated_mining:block/blemished_silver_brick_slab"
+    },
+    "type=double": {
+      "model": "integrated_mining:block/blemished_silver_bricks"
+    },
+    "type=top": {
+      "model": "integrated_mining:block/blemished_silver_brick_slab_top"
+    }
+  }
+}

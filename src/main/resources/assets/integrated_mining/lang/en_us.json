@@ -6,7 +6,7 @@
   "item.integrated_mining.rough_spinel_shard": "Rough Spinel Shard",
   "item.integrated_mining.rough_spinel": "Rough Spinel",
   "item.integrated_mining.spinel_shard": "Spinel Shard",
-  "block.integrated_mining.rough_spinel_block": "Rough Spinel Block",
+  "block.integrated_mining.rough_spinel_block": "Block of Rough Spinel",
 
   "block.integrated_mining.andesite_tin_ore": "Andesite Tin Ore",
   "block.integrated_mining.diorite_tin_ore": "Diorite Tin Ore",
@@ -48,5 +48,29 @@
   "item.integrated_mining.waxed_copper_spear": "Waxed Copper Spear",
   "item.integrated_mining.waxed_exposed_copper_spear": "Waxed Exposed Copper Spear",
   "item.integrated_mining.waxed_weathered_copper_spear": "Waxed Weathered Copper Spear",
-  "item.integrated_mining.waxed_oxidized_copper_spear": "Waxed Oxidized Copper Spear"
+  "item.integrated_mining.waxed_oxidized_copper_spear": "Waxed Oxidized Copper Spear",
+
+  "item.integrated_mining.blemished_silver_ingot": "Blemished Silver Ingot",
+  "item.integrated_mining.tarnished_silver_ingot": "Tarnished Silver Ingot",
+
+  "block.integrated_mining.blemished_silver_ingot_placed": "Blemished Silver Ingot",
+  "block.integrated_mining.tarnished_silver_ingot_placed": "Tarnished Silver Ingot",
+  "block.integrated_mining.blemished_silver_block": "Block of Blemished Silver",
+  "block.integrated_mining.tarnished_silver_block": "Block of Tarnished Silver",
+  "block.integrated_mining.blemished_silver_bars": "Blemished Silver Bars",
+  "block.integrated_mining.tarnished_silver_bars": "Tarnished Silver Bars",
+  "block.integrated_mining.blemished_medium_weighted_pressure_plate": "Blemished Medium Weighted Pressure Plate",
+  "block.integrated_mining.tarnished_medium_weighted_pressure_plate": "Tarnished Medium Weighted Pressure Plate",
+  "block.integrated_mining.blemished_silver_chain": "Blemished Silver Chain",
+  "block.integrated_mining.tarnished_silver_chain": "Tarnished Silver Chain",
+  "block.integrated_mining.blemished_silver_bricks": "Blemished Silver Plated Bricks",
+  "block.integrated_mining.tarnished_silver_bricks": "Tarnished Silver Plated Bricks",
+  "block.integrated_mining.blemished_silver_brick_stairs": "Blemished Silver Plated Brick Stairs",
+  "block.integrated_mining.tarnished_silver_brick_stairs": "Tarnished Silver Plated Brick Stairs",
+  "block.integrated_mining.blemished_silver_brick_slab": "Blemished Silver Plated Brick Slab",
+  "block.integrated_mining.tarnished_silver_brick_slab": "Tarnished Silver Plated Brick Slab",
+  "block.integrated_mining.blemished_silver_brick_wall": "Blemished Silver Plated Brick Wall",
+  "block.integrated_mining.tarnished_silver_brick_wall": "Tarnished Silver Plated Brick Wall",
+  "block.integrated_mining.blemished_chiseled_silver_bricks": "Blemished Chiseled Silver Plated Bricks",
+  "block.integrated_mining.tarnished_chiseled_silver_bricks": "Tarnished Chiseled Silver Plated Bricks"
 }
